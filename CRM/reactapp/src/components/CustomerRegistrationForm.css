@@ -1,0 +1,55 @@
+.customer-registration-form {
+  max-width: 500px;  
+  margin: 30px auto;  
+  padding: 25px 30px;  
+  background: #ffffff !important;  
+  border-radius: 10px;  
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);  
+  font-family: Arial, sans-serif;
+}
+.customer-registration-form h2 {
+  font-size: 22px;  
+  margin-bottom: 20px;  
+  color: #2d2d2d;  
+  text-align: center;  
+  font-weight: bold;
+}
+.customer-registration-form label { 
+  display: block;  
+  margin-bottom: 8px;  
+  font-weight: 600;  
+  color: #444;  
+  font-size: 14px;
+}
+.customer-registration-form input,.customer-registration-form select { 
+  width: 100%;  
+  padding: 10px 12px;  
+  margin-bottom: 16px;  
+  border: 1px solid #ccc;  
+  border-radius: 6px;  
+  font-size: 14px;  
+  transition: all 0.3s ease;
+}
+.customer-registration-form input:focus,
+.customer-registration-form select:focus {
+  border-color: #28a745;  
+  box-shadow: 0 0 4px rgba(40, 167, 69, 0.4);  
+  outline: none;
+}
+.customer-registration-form button {
+  width: 100%;  
+  background-color: #28a745;  
+  color: white;  
+  padding: 10px 14px;  
+  border: none;  
+  border-radius: 6px;  
+  cursor: pointer;  
+  font-size: 15px;  
+  font-weight: bold;  
+  letter-spacing: 0.5px;  
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+.customer-registration-form button:hover {
+  background-color: #1e7e34;  
+  transform: scale(1.02);
+}

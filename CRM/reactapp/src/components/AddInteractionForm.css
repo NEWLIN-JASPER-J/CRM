@@ -1,0 +1,59 @@
+.add-interaction-form { 
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;  
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.add-interaction-form h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+  text-align: center; 
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.add-interaction-form label {
+  display: block;
+  margin-bottom: 6px; 
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+}
+.add-interaction-form select,
+.add-interaction-form input,
+.add-interaction-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.add-interaction-form select:focus,
+.add-interaction-form input:focus,
+.add-interaction-form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.15);
+}
+.add-interaction-form textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+.add-interaction-form button {
+  display: block;
+  width: 100%;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background-color 0.25s ease-in-out, transform 0.1s ease-in-
+}

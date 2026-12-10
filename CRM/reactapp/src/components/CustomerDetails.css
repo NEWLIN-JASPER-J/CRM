@@ -1,0 +1,91 @@
+.customer-details { 
+max-width: 650px;
+margin: 30px auto;  
+padding: 25px;  
+background: #ffffff;  
+border-radius: 12px;  
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);  
+font-family: 'Segoe UI', Arial, sans-serif;  
+border: 1px solid #f0f0f0;
+}
+
+.customer-details h2 {
+margin-bottom: 20px;  
+font-size: 24px;  
+font-weight: 700;  
+color: #1a1a1a;  
+text-align: center;  
+border-bottom: 2px solid #f0f0f0;  
+padding-bottom: 8px;
+}
+
+.customer-info {
+margin-bottom: 20px;  
+padding: 15px;  
+background: #fafafa;  
+border-radius: 8px;
+}
+
+.customer-info p {
+margin: 8px 0;  
+font-size: 15.5px;  
+color: #444;  
+display: flex;  
+justify-content: space-between;
+}
+
+.customer-info p span {
+font-weight: 600;  
+color: #222;
+}
+
+.customer-interactions {
+margin-top: 25px;
+}
+
+.customer-interactions h3 {
+font-size: 20px;  
+margin-bottom: 12px;  
+font-weight: 600;  
+color: #333;
+}
+
+.customer-interactions ul {
+list-style: none;  
+padding: 0;  
+margin: 0;
+}
+
+.customer-interactions li {
+background: #f9f9f9;  
+padding: 12px 14px;  
+margin-bottom: 8px;  
+border-radius: 8px;  
+border: 1px solid #e6e6e6;  
+font-size: 14.5px;  
+color: #444;  
+line-height: 1.5;  
+transition: background 0.2s ease-in-out;
+}
+
+.customer-interactions li:hover {
+background: #eef6ff;
+}
+
+.customer-interactions li:nth-child(even) {
+background: #f4f7fa;
+}
+
+.error {
+color: #d93025;  
+font-size: 14px;  
+margin: 12px 0;  
+text-align: center;
+}
+
+.success {
+color: #188038;  
+font-size: 14px;  
+margin: 12px 0;  
+text-align: center;
+}
